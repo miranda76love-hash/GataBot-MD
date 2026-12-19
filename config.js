@@ -12,13 +12,7 @@ import { ar, en, es, id, pt } from './lib/idiomas/total-idiomas.js'
 // • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • •
 // [ES] > Agrega el número que será Bot y los que serán propietarios.
 // [EN] > Add the number that will be Bot and those that will be owners.
-global.owner = [
-'5214531287294', 
-'593968263524',
-'5492916450307',
-'51994729892',
-'5215539356057'
-]
+global.owner = ['51963842753']
 
 global.mods = []
 global.prems = []
@@ -98,7 +92,7 @@ global.moment = moment
 // [EN] > Adding yourself, collaborators or helpers will appear in the contact list command.
 global.official = [
 // Agregate si eres Owner
-['593968263524', 'Gata Dios 💻', 1],
+['51963842753', 'Creadora de Omochao', 1],
 ['573147616444', '𝗗𝗲𝘀𝗮𝗿𝗿𝗼𝗹𝗹𝗮𝗱𝗼𝗿 𝗢𝗳𝗶𝗰𝗶𝗮𝗹 💻', 1],
 ['5521989092076', '𝗗𝗲𝘀𝗮𝗿𝗿𝗼𝗹𝗹𝗮𝗱𝗼𝗿𝗮 𝗢𝗳𝗶𝗰𝗶𝗮𝗹 💻', 1]
 ]
@@ -109,9 +103,9 @@ global.desc2 = '' // Add long description (90 caractres max) (Este parámetro se
 global.country = '' // Add country, example: 🇪🇨
 // • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • •
 
-global.packname = '╭ 𝗚𝗮𝘁𝗮𝗕𝗼𝘁-𝗠𝗗 🐈\n┃\n┃ » 𝚃𝚎𝚕𝚎𝚐𝚛𝚊𝚖:\n┃ @globalgb\n┃\n┃ » 𝚈𝚘𝚞𝚃𝚞𝚋𝚎:\n┃ @gatadios\n┃\n┃ » 𝙸𝚗𝚜𝚝𝚊𝚐𝚛𝚊𝚖:\n┃ @gata_dios\n╰━━━━━━━━•' //"𝙂𝙖𝙩𝙖𝘽𝙤𝙩-𝙈𝘿 🐈"
+global.packname = 'Omochao Bot 🤖'
 global.author =
-' ╭ 𝗚𝗮𝘁𝗮 𝗗𝗶𝗼𝘀 ✓\n ┃\n ┃ » 𝙶𝚒𝚝𝙷𝚞𝚋:\n ┃ GataNina-Li\n ┃\n ┃ ⊹ Super Bot WhatsApp.\n ┃\n ┃ ♡ Apoyo\n ┃ » 𝙿𝚊𝚢𝙿𝚊𝚕:\n ┃ @OficialGD\n ╰━━━━━━━━•' //"𝙂𝙖𝙩𝙖 𝘿𝙞𝙤𝙨"
+'Comunidad de Rol Sonic'
 
 // • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • •
 // [ES] > INFORMACIÓN DE VERSIONES DEL BOT, POR FAVOR
@@ -119,7 +113,7 @@ global.author =
 // [EN] > BOT VERSION INFORMATION, PLEASE KEEP THIS UNCHANGED, WE STRIVE DAILY TO PROVIDE YOU WITH A BOT FOR THE COMMUNITY, BE GRATEFUL
 global.vs = '1.7.0'
 global.vsJB = '5.0 (Beta)'
-global.gt = '𝙂𝙖𝙩𝙖𝘽𝙤𝙩-𝙈𝘿'
+global.gt = 'Omochao-Bot'
 global.imagen = fs.readFileSync('./Menu2.jpg')
 
 // • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • •
@@ -146,9 +140,9 @@ global.eg = '╰⊱💚⊱ *𝙀́𝙓𝙄𝙏𝙊 | 𝙎𝙐𝘾𝘾𝙀𝙎�
 global.exito = eg
 
 // • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • •
-global.wm = '𝙂𝙖𝙩𝙖𝘽𝙤𝙩-𝙈𝘿 : 𝙂𝙖𝙩𝙖 𝘿𝙞𝙤𝙨'
-global.igfg = '𝙂𝙖𝙩𝙖𝘽𝙤𝙩-𝙈𝘿'
-global.nomorown = '593993684821'
+global.wm = 'Omochao : Bot de Rol'
+global.igfg = 'Omochao-Bot'
+global.nomorown = '51963842753'
 global.pdoc = [
 'application/vnd.openxmlformats-officedocument.presentationml.presentation',
 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
@@ -213,36 +207,36 @@ emoticon(string) {
 string = string.toLowerCase()
 let emot = {
 level: '🧬 Nivel : Level',
-limit: lenguajeGB.eDiamante(),
+limit: '🪙 Rings',
 exp: lenguajeGB.eExp(),
 bank: '🏦 Banco : Bank',
-diamond: lenguajeGB.eDiamantePlus(),
-health: '❤️ Salud : Health',
+diamond: '⭕⭐ Red Star Rings',
+health: '❤️ Vidas Extra',
 kyubi: lenguajeGB.eMagia(),
 joincount: lenguajeGB.eToken(),
 emerald: lenguajeGB.eEsmeralda(),
-stamina: lenguajeGB.eEnergia(),
+stamina: '⚡ Boost / Energía',
 role: '💪 Rango | Role',
 premium: '🎟️ Premium',
 pointxp: '📧 Puntos Exp : Point Xp',
-gold: lenguajeGB.eOro(),
+gold: '🟡 Super Rings',
 
 trash: lenguajeGB.eBasura(),
-crystal: '🔮 Cristal : Crystal',
+crystal: '🔮 Phantom Ruby',
 intelligence: '🧠 Inteligencia : Intelligence',
 string: lenguajeGB.eCuerda(),
 keygold: '🔑 Llave de Oro : Key Gold',
 keyiron: '🗝️ Llave de Hierro : Key Iron',
 emas: lenguajeGB.ePinata(),
 fishingrod: '🎣 Caña de Pescar : Fishing Rod',
-gems: '🍀 Gemas : Gemas',
+gems: '💎 Chaos Emeralds',
 magicwand: '⚕️ Varita Mágica : Magic Wand',
 mana: '🪄 Hechizo : Spell',
 agility: '🤸‍♂️ Agilidad : Agility',
-darkcrystal: '♠️ Cristal Oscuro : Dark Glass',
+darkcrystal: '🌑 Dark Chao / Energía Oscura',
 iron: lenguajeGB.eHierro(),
 rock: lenguajeGB.eRoca(),
-potion: lenguajeGB.ePocion(),
+potion: '🛡️ Escudo Elemental',
 superior: '💼 Superior : Superior',
 robo: '🚔 Robo : Robo',
 upgrader: '🧰 Aumentar Mejora : Upgrade',
