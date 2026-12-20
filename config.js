@@ -178,11 +178,11 @@ global.htjava = '⫹⫺'
 global.htki = '*⭑•̩̩͙⊱•••• ☪*'
 global.htka = '*☪ ••••̩̩͙⊰•⭑*'
 
-global.comienzo = '• • ◕◕════'
-global.fin = ' • •'
+global.comienzo = '• • ⭕⭐═══' (o '• • 🤖═══'
+global.fin = '═══🪙 • •'
 
-global.botdate = `⫹⫺ Date :  ${moment.tz('America/Los_Angeles').format('DD/MM/YY')}` //Asia/Jakarta
-global.bottime = `𝗧 𝗜 𝗠 𝗘 : ${moment.tz('America/Los_Angeles').format('HH:mm:ss')}` //America/Los_Angeles
+global.botdate = `⫹⫺ Date :  ${moment.tz('America/Lima').format('DD/MM/YY')}` //Asia/Jakarta
+global.bottime = `𝗧 𝗜 𝗠 𝗘 : ${moment.tz('America/Lima').format('HH:mm:ss')}` //America/Los_Angeles
 global.fgif = {
 key: {
 participant: '0@s.whatsapp.net'
@@ -230,8 +230,8 @@ keyiron: '🗝️ Llave de Hierro : Key Iron',
 emas: lenguajeGB.ePinata(),
 fishingrod: '🎣 Caña de Pescar : Fishing Rod',
 gems: '💎 Chaos Emeralds',
-magicwand: '⚕️ Varita Mágica : Magic Wand',
-mana: '🪄 Hechizo : Spell',
+magicwand: '🔮 Cetro de Joyas : Magic Wand',
+mana: '⚡ Energía Chaos : Spell',
 agility: '🤸‍♂️ Agilidad : Agility',
 darkcrystal: '🌑 Dark Chao / Energía Oscura',
 iron: lenguajeGB.eHierro(),
