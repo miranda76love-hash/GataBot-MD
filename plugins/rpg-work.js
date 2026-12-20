@@ -1,14 +1,14 @@
 // creditos a https://github.com/FG98F
 let handler = async (m, {conn, isPrems}) => {
 //let hasil = Math.floor(Math.random() * 5000)
-let pp = 'https://c4.wallpaperflare.com/wallpaper/991/456/22/sketch-artist-anime-anime-girls-arknights-swire-arknights-hd-wallpaper-preview.jpg'
+let pp = 'https://cdna.artstation.com/p/assets/images/images/042/434/034/large/amanda-hope-asset.jpg?1634512466'
 let gata = Math.floor(Math.random() * 3000)
 global.db.data.users[m.sender].exp += gata * 1
 let time = global.db.data.users[m.sender].lastwork + 600000
 if (new Date() - global.db.data.users[m.sender].lastwork < 600000)
 throw `*Ya trabajaste, espere unos ${msToTime(time - new Date())} para volver a trabajar!!*`
 
-await conn.reply(m.chat, `*${pickRandom(global.work)}* ${gata} XP`, fkontak, pp, m)
+await conn.reply(m.chat, `*${pickRandom(global.work)}* ${gata} 🪙 Rings`, fkontak, pp, m)
 /*conn.sendHydrated(m.chat, wm, `${pickRandom(global.work)} ${gata} XP`, pp, md, '饾檪饾櫈饾櫓饾檭饾櫔饾櫁', null, null, [
 ['饾棤 饾棙 饾棥 饾棬 鈽橈笍', `#menu`]
 ], m,) */
